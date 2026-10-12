@@ -9,7 +9,7 @@ Repositorio oficial de validación experimental, telemetría de servidor y docim
 
 ---
 
-## 📌 Propósito del Proyecto
+## Propósito del Proyecto
 
 En el sector farmacéutico B2B (línea oftalmológica), la fuerza de ventas institucional analiza manualmente reportes históricos en Excel y el ERP para decidir qué productos ofrecer a clínicas, hospitales y boticas. Este proceso manual genera una alta **latencia cognitiva** (~25 minutos por cliente) y sesgos heurísticos (*Data Decay*) que estancan la penetración del catálogo.
 
@@ -19,7 +19,7 @@ Para resolver esta problemática, esta investigación implementa y contrasta baj
 
 ---
 
-## 📂 Estructura de Archivos en el Directorio (`tesis_scripts`)
+## Estructura de Archivos en el Directorio (`tesis_scripts`)
 
 El proyecto está estructurado de forma modular en la carpeta `tesis_scripts` para permitir la auditoría directa de datos y código por cada Objetivo Específico:
 
@@ -36,7 +36,7 @@ El proyecto está estructurado de forma modular en la carpeta `tesis_scripts` pa
 
 ---
 
-## 🛠️ Instrucciones de Instalación y Ejecución Paso a Paso
+## Instrucciones de Instalación y Ejecución Paso a Paso
 
 Siga estos pasos para ejecutar los scripts en cualquier entorno local y reproducir de forma exacta las tablas y pruebas estadísticas del Capítulo IV de la tesis:
 
@@ -58,7 +58,7 @@ Ejecute en la terminal cualquiera de los scripts utilizando los siguientes coman
 
 ---
 
-## 🎯 Resumen Metodológico Detallado por Objetivo Específico
+## Resumen Metodológico Detallado por Objetivo Específico
 
 A continuación se explica qué se evalúa en cada objetivo específico de la investigación, cómo se midió cada indicador y qué resultado arroja la ejecución de cada script:
 
@@ -143,7 +143,7 @@ A continuación se explica qué se evalúa en cada objetivo específico de la in
 
 ---
 
-## 📊 Tabla Resumen General de Resultados Auditados
+## Tabla Resumen General de Resultados Auditados
 
 | Dimensión Evaluada (ISO/IEC 25010 / Sociotécnica) | Objetivo | Machine Learning ($X_2$: K-Means + Apriori + Reg. Pol.) | Deep Learning ($X_1$: Attention-GRU + NCF) | Prueba Estadística / Significancia | Arquitectura Dominante |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -160,7 +160,7 @@ A continuación se explica qué se evalúa en cada objetivo específico de la in
 
 ---
 
-## 🔒 Gobernanza de Datos y Confidencialidad (NDA)
+## Gobernanza de Datos y Confidencialidad (NDA)
 
 En estricto cumplimiento de las políticas corporativas de seguridad de la información y acuerdos de no divulgación (NDA) de **Laboratorios Sophia**:
 * Los identificadores de clientes en las particiones de prueba nacional han sido tokenizados (`CLI_004` a `CLI_341`), manteniendo la trazabilidad cruzada con los códigos del padrón institucional.
@@ -168,8 +168,8 @@ En estricto cumplimiento de las políticas corporativas de seguridad de la infor
 
 ---
 
-## 👤 Autoría y Filiación Académica
+## Autoría y Filiación Académica
 
-* **Autor:** Leonardo Gabriel Sánchez Romero
+* **Autores:** Leonardo Gabriel Sanchez Romero/ Diego Sanchez Chuqui,amgp
 * **Programa Académico:** Escuela Profesional de Ingeniería de Computación y Sistemas
 * **Institución:** Universidad Privada Antenor Orrego (UPAO) — Trujillo, Perú (2026)
