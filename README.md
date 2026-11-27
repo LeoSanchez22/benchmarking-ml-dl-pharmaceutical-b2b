@@ -1,11 +1,11 @@
-# Benchmarking de Arquitecturas Predictivas (Machine Learning vs. Deep Learning) en Ventas B2B — Laboratorios Sophia
+# Benchmarking de Arquitecturas Predictivas (Machine Learning vs. Deep Learning) en Ventas B2B — Laboratorios farmaceuticos
 
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![ISO/IEC 25010](https://img.shields.io/badge/Est%C3%A1ndar-ISO%2FIEC%2025010-success.svg)]()
 [![Reproducibilidad](https://img.shields.io/badge/Auditor%C3%ADa-100%25%20Replicable-orange.svg)]()
 [![Dominio](https://img.shields.io/badge/Dominio-Farmac%C3%A9utico%20B2B%20(Oftalmolog%C3%ADa)-critical.svg)]()
 
-Repositorio oficial de validación experimental, telemetría de servidor y docimasia estadística correspondiente a la tesis de ingeniería desarrollada en **Laboratorios farmaceuticos(Sede Trujillo, Perú)**.
+Repositorio oficial de validación experimental, telemetría de servidor y docimasia estadística correspondiente a la tesis de ingeniería desarrollada en **Laboratorios farmaceuticos (Sede Trujillo, Perú)**.
 
 ---
 
