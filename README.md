@@ -5,7 +5,7 @@
 [![Reproducibilidad](https://img.shields.io/badge/Auditor%C3%ADa-100%25%20Replicable-orange.svg)]()
 [![Dominio](https://img.shields.io/badge/Dominio-Farmac%C3%A9utico%20B2B%20(Oftalmolog%C3%ADa)-critical.svg)]()
 
-Repositorio oficial de validación experimental, telemetría de servidor y docimasia estadística correspondiente a la tesis de ingeniería desarrollada en **Laboratorios Sophia (Sede Trujillo, Perú)**.
+Repositorio oficial de validación experimental, telemetría de servidor y docimasia estadística correspondiente a la tesis de ingeniería desarrollada en **Laboratorios farmaceuticos(Sede Trujillo, Perú)**.
 
 ---
 
