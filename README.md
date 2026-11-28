@@ -166,10 +166,3 @@ En estricto cumplimiento de las políticas corporativas de seguridad de la infor
 * Los identificadores de clientes en las particiones de prueba nacional han sido tokenizados (`CLI_004` a `CLI_341`), manteniendo la trazabilidad cruzada con los códigos del padrón institucional.
 * Se excluyeron de los archivos `.csv` públicos los precios unitarios netos, costos y márgenes financieros (EBITDA), conservando íntegramente las magnitudes físicas (unidades dispensadas de SKUs oftalmológicos) y los registros cronométricos necesarios para la replicabilidad matemática.
 
----
-
-## Autoría y Filiación Académica
-
-* **Autores:** Leonardo Gabriel Sanchez Romero/ Diego Sanchez Chuqui,amgp
-* **Programa Académico:** Escuela Profesional de Ingeniería de Computación y Sistemas
-* **Institución:** Universidad Privada Antenor Orrego (UPAO) — Trujillo, Perú (2026)
